@@ -11,7 +11,7 @@ import numpy as np
 # =========================
 np.random.seed(42)
 
-X = np.random.rand(2000, 10) in
+X = np.random.rand(2000, 10) 
 y = (X.sum(axis=1) > 5).astype(int)
 
 # Normalização
